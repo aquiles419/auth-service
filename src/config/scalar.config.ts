@@ -1,0 +1,35 @@
+import { ApiReferenceOptions } from '@scalar/nestjs-api-reference';
+
+export const scalarConfig = (openApiSpec: string): ApiReferenceOptions => ({
+  content: openApiSpec,
+  hideTestRequestButton: true,
+  hideClientButton: true,
+  hideDarkModeToggle: true,
+  theme: 'kepler',
+  showSidebar: true,
+  showDeveloperTools: 'localhost',
+  operationTitleSource: 'summary',
+  persistAuth: false,
+  telemetry: true,
+  layout: 'modern',
+  isEditable: false,
+  isLoading: false,
+  documentDownloadType: 'both',
+  hideModels: true,
+  hideSearch: false,
+  showOperationId: false,
+  withDefaultFonts: true,
+  defaultOpenAllTags: false,
+  expandAllModelSections: false,
+  expandAllResponses: false,
+  orderSchemaPropertiesBy: 'alpha',
+  orderRequiredPropertiesFirst: true,
+  _integration: 'nestjs',
+  default: false,
+  slug: 'auth-service',
+  title: 'Auth Service API',
+  pageTitle: 'Auth Service API | Documentação',
+  customCss: `
+    a[href*="scalar.com"] { display: none !important; }
+  `,
+});
